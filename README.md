@@ -1,12 +1,24 @@
-# React + Vite
+# React Context Login Example
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React project demonstrating how to use the **Context API** to share user login state across components.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📂 Project Structure
+src/
+├─ components/
+│ ├─ Login.jsx
+│ ├─ Profile.jsx
+│
+├─ context/
+│ ├─ UserContext.js
+│ ├─ UserContextProvider.jsx
+│
+├─ App.js
+├─ App.css
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **UserContext.js** → creates the React context.  
+- **UserContextProvider.jsx** → provides user state to all child components.  
+- **Login.jsx** → form to set username and password into context.  
+- **Profile.jsx** → displays logged-in user or asks user to log in.  
+- **App.js** → wraps everything inside `UserContextProvider`.
